@@ -1,0 +1,77 @@
+body{
+  font-family: Arial;
+  background: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+/* BOX */
+.box{
+  width: 300px;
+  margin: 100px auto;
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+
+/* DASHBOARD */
+#dashboard{
+  padding: 20px;
+}
+
+.hidden{
+  display: none;
+}
+
+h1{
+  text-align: center;
+}
+
+/* INPUT */
+input,textarea,select{
+  width: 90%;
+  padding: 8px;
+  margin: 5px;
+}
+
+/* BUTTON */
+button{
+  padding: 8px 15px;
+  background: #2196f3;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover{
+  background: #1976d2;
+}
+
+/* SECTION */
+.section {
+    background: white;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 5px gray;
+    max-width: 40%;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TASK */
+li{
+  list-style: none;
+  padding: 5px;
+  background: #eee;
+  margin: 5px;
+  cursor: pointer;
+}
+
+/* NOTES */
+.note{
+  background: #ffffcc;
+  padding: 10px;
+  margin: 5px;
+}
